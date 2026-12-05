@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Saturday Ledger — Saturday, 5 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; background: #f8f2e4; color: #1c1a17;
+         font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif; overflow: hidden; }
+  .page { width: 1024px; height: 1024px; padding: 18px 26px 14px 26px; }
+
+  /* ---- Masthead: deep aubergine band, cream rules ---- */
+  .masthead { background: #4a1e3c; color: #fdf8ec; padding: 9px 18px 8px 18px;
+              border-top: 4px solid #c9a24b; border-bottom: 4px solid #c9a24b; }
+  .mast-top { display: flex; justify-content: space-between; align-items: baseline;
+              font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10px;
+              letter-spacing: 2.5px; text-transform: uppercase; color: #e8cfa0; }
+  .mast-name { text-align: center; font-size: 52px; line-height: 1.02; font-weight: bold;
+               letter-spacing: 1px; margin-top: 1px; }
+  .mast-sub { text-align: center; font-size: 11px; letter-spacing: 5px;
+              text-transform: uppercase; color: #e8cfa0; margin-top: 3px; }
+
+  /* ---- Date strip ---- */
+  .dateline { display: flex; justify-content: space-between; align-items: center;
+              padding: 7px 2px; border-bottom: 2px solid #4a1e3c;
+              font-family: "DejaVu Sans", Arial, sans-serif; }
+  .dateline .date { font-size: 19px; font-weight: bold; color: #4a1e3c; }
+  .dateline .mid { font-size: 10px; letter-spacing: 2px; color: #6b5a52; text-transform: uppercase; }
+  .dateline .right { font-size: 10px; letter-spacing: 1.5px; color: #6b5a52; text-transform: uppercase; }
+
+  /* ---- Lead headline ---- */
+  h1 { font-size: 42px; line-height: 1.02; text-align: center; font-weight: bold;
+       margin: 8px 0 3px 0; letter-spacing: 0.5px; }
+  .deck { text-align: center; font-size: 14px; font-style: italic; color: #3d3430;
+          line-height: 1.28; margin-bottom: 8px; }
+  .deck b { font-style: normal; }
+
+  /* ---- Hero row ---- */
+  .hero-row { display: flex; gap: 14px; }
+  .hero-img { width: 628px; flex: none; }
+  .hero-img img { width: 628px; height: 268px; object-fit: cover; object-position: 50% 0%;
+                  display: block; border: 1px solid #4a1e3c; }
+  .caption { font-size: 10.5px; line-height: 1.35; color: #4d443d; font-style: italic;
+             padding-top: 4px; }
+  .caption b { font-style: normal; }
+  .brief { flex: 1; border: 2px solid #4a1e3c; background: #f3e9d8; padding: 9px 11px; }
+  .brief h3 { background: #4a1e3c; color: #fdf8ec; font-family: "DejaVu Sans", Arial, sans-serif;
+              font-size: 12px; letter-spacing: 2px; text-align: center; padding: 5px 0;
+              margin: -9px -11px 8px -11px; }
+  .brief ul { list-style: none; }
+  .brief li { font-size: 12px; line-height: 1.32; margin-bottom: 7px; padding-left: 11px;
+              text-indent: -11px; }
+  .brief li::before { content: "▪ "; color: #4a1e3c; }
+  .brief li b { color: #4a1e3c; }
+
+  .rule { border-top: 1px solid #4a1e3c; margin: 8px 0; }
+  .rule.thick { border-top: 3px solid #4a1e3c; }
+
+  /* ---- Three-column rows ---- */
+  .cols3 { display: flex; gap: 16px; }
+  .col { flex: 1; }
+  .col + .col { border-left: 1px solid #b9a98f; padding-left: 16px; }
+  .kicker { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.5px; font-weight: bold;
+            letter-spacing: 2px; color: #4a1e3c; text-transform: uppercase; margin-bottom: 3px; }
+  h2 { font-size: 19px; line-height: 1.12; margin-bottom: 4px; }
+  .story { font-size: 12.5px; line-height: 1.38; text-align: justify; }
+  .story b { color: #4a1e3c; }
+
+  .short { margin-bottom: 9px; }
+  .short h4 { font-size: 14.5px; line-height: 1.15; margin-bottom: 2px; }
+  .short p { font-size: 11.5px; line-height: 1.32; text-align: justify; }
+
+  /* ---- Markets strip ---- */
+  .markets { background: #4a1e3c; color: #fdf8ec; margin-top: 10px; padding: 7px 12px;
+             font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px;
+             display: flex; justify-content: space-between; }
+  .markets b { color: #e8cfa0; }
+  .markets .down { color: #f0a8a0; }
+  .markets .up { color: #a8d8a0; }
+  .footer { text-align: center; font-size: 9px; color: #6b5a52; margin-top: 7px;
+            font-family: "DejaVu Sans", Arial, sans-serif; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="masthead">
+    <div class="mast-top"><span>Est. 2026 &middot; Vol. I</span><span>World Edition</span><span>No. 339</span></div>
+    <div class="mast-name">The Saturday Ledger</div>
+    <div class="mast-sub">All the world&rsquo;s news &middot; in one page</div>
+  </div>
+
+  <div class="dateline">
+    <span class="date">Saturday, 5 December 2026</span>
+    <span class="mid">Havana &middot; Beijing &middot; Washington &middot; Gaza &middot; Moscow</span>
+    <span class="right">13 stories &middot; markets close Friday</span>
+  </div>
+
+  <h1>HAVANA AIRSPACE BREACHED</h1>
+  <p class="deck">Leaflet plane crosses Cuban skies on Friday morning &mdash; D&iacute;az-Canel denounces a
+  <b>&ldquo;flagrant violation&rdquo;</b> as a Cuban jet roars over El Vedado at 10:55 a.m.</p>
+
+  <div class="hero-row">
+    <div class="hero-img">
+      <img src="hero.jpg" alt="Ultralight aircraft scattering leaflets over Havana">
+      <p class="caption"><b>HAVANA, FRIDAY.</b> A small Canadian-registered ultralight, C-ILYU, drops
+      leaflets over the Capitolio and the historic centre. Less than an hour later an olive-green
+      Cuban L-39 jet flew low over Presidents&rsquo; Avenue in El Vedado, residents watching from rooftops.</p>
+    </div>
+    <div class="brief">
+      <h3>THE DAY IN BRIEF</h3>
+      <ul>
+        <li><b>CUBA:</b> pilot detained in Florida; U.S. denies involvement.</li>
+        <li><b>CHINA:</b> Kim ends first state visit in 44 years.</li>
+        <li><b>PAPUA:</b> at least 62 killed in unrest.</li>
+        <li><b>UKRAINE:</b> major strike hits Russia&rsquo;s largest explosives maker.</li>
+        <li><b>U.S.:</b> Democrats win 260 House seats.</li>
+        <li><b>NOBEL:</b> peace committee chair ousted &mdash; first in 125 years.</li>
+        <li><b>GAZA:</b> stabilisation force approved for pilot deployment.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rule thick"></div>
+
+  <div class="cols3">
+    <div class="col">
+      <div class="kicker">Beijing &middot; 1&ndash;3 December</div>
+      <h2>Kim&rsquo;s China visit ends after 44-year first</h2>
+      <p class="story">Kim Jong Un concluded his first state visit to China &mdash; the first by a North
+      Korean leader in 44 years &mdash; with a 21-gun salute and talks with Xi Jinping, tea at
+      Zhongnanhai and a Tianjin tour. Readouts omit denuclearisation.</p>
+    </div>
+    <div class="col">
+      <div class="kicker">Papua &middot; Indonesia</div>
+      <h2>At least 62 killed in Papua unrest</h2>
+      <p class="story">Indonesian police report at least 62 people killed in unrest in Papua, as
+      security forces move to restore order across the region.</p>
+    </div>
+    <div class="col">
+      <div class="kicker">Kyiv &middot; War in Ukraine</div>
+      <h2>Ukraine strikes deep into Russia</h2>
+      <p class="story">Ukraine launched a major attack on Russia, hitting its largest explosives maker, a
+      military intelligence centre and a seaport, as Zelenskyy pushes for more interceptors while Russian
+      attacks intensify.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <div class="cols3">
+    <div class="col">
+      <div class="short">
+        <h4>Democrats take the House with 260 seats</h4>
+        <p>Democrats have secured 260 seats in the U.S. House of Representatives, their largest majority
+        in more than three decades.</p>
+      </div>
+      <div class="short">
+        <h4>Nobel peace chair ousted</h4>
+        <p>Norway&rsquo;s Labour Party declined to reappoint J&oslash;rgen Watne Frydnes as chair of the Nobel
+        Peace Prize committee &mdash; the first time in 125 years a sitting chair has not been reappointed.</p>
+      </div>
+      <div class="short">
+        <h4>Five killed in Sarov fire</h4>
+        <p>Five people were killed in a fire at Russia&rsquo;s Sarov nuclear research centre.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="short">
+        <h4>Gaza stabilisation force approved</h4>
+        <p>Israel approved a pilot deployment of an International Stabilisation Force to Gaza. A UN report
+        says Israel and Hezbollah may have committed war crimes in Lebanon since March.</p>
+      </div>
+      <div class="short">
+        <h4>Fort Hood execution set for today</h4>
+        <p>The U.S. Army rescheduled the firing-squad execution of Nidal Hasan, convicted of the 2009 Fort
+        Hood massacre in which 13 were killed, for 5 December. The Supreme Court will not stop it.</p>
+      </div>
+      <div class="short">
+        <h4>China tests satellite weapon</h4>
+        <p>China fired a satellite-based weapon at a missile in an unprecedented space test, according to
+        a report.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="short">
+        <h4>Gonz&aacute;lez returns to Venezuela</h4>
+        <p>Exiled opposition leader Edmundo Gonz&aacute;lez returned to Venezuela after two years in exile.</p>
+      </div>
+      <div class="short">
+        <h4>UN seeks $2.8bn for Horn of Africa</h4>
+        <p>The United Nations seeks $2.8 billion in humanitarian aid to tackle hunger and famine risk in
+        the Horn of Africa.</p>
+      </div>
+      <div class="short">
+        <h4>El Ni&ntilde;o to persist into 2027</h4>
+        <p>A supersized El Ni&ntilde;o is set to persist into 2027, prolonging extreme weather risk, the
+        World Meteorological Organization says. India passed women&rsquo;s reservation and delimitation bills;
+        a magnitude 5.5 quake struck Turkey&rsquo;s Central Region.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="markets">
+    <span><b>MARKETS &mdash; FRIDAY CLOSE</b></span>
+    <span>S&amp;P 500 <b>7,297.07</b> <span class="down">&minus;1.47%</span></span>
+    <span>Nasdaq <b>24,186.78</b> <span class="down">&minus;2.37%</span></span>
+    <span>Dow <b>50,760.79</b> <span class="down">&minus;0.77%</span></span>
+    <span>Gold <b>~$3,808</b> <span class="up">+1.0%</span></span>
+    <span>WTI <b>~$83.18</b> <span class="down">&minus;1.4%</span></span>
+  </div>
+
+  <p class="footer">Sources: Reuters &middot; AFP &middot; AP &middot; Al Jazeera &middot; KCNA &middot; World Meteorological Organization &mdash;
+  All stories reported 3&ndash;5 December 2026 &middot; The Saturday Ledger &mdash; Saturday, 5 December 2026</p>
+
+</div>
+</body>
+</html>
